@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102d67">
+<title>SINGERMAN DATA SERVICES | Buy Data, Airtime & Pay Bills</title>
+<style>
+:root{--navy:#102d67;--blue:#17458f;--gold:#e2b64b;--ink:#17233b;--muted:#68758b;--paper:#f5f7fb;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--white)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #e9edf4}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.2px;color:var(--navy)}
+.logo{width:43px;height:43px;border-radius:13px;background:linear-gradient(145deg,var(--navy),#2457a5);display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:20px;box-shadow:0 7px 18px #102d6725}
+.brand small{display:block;font-size:10px;letter-spacing:2px;color:#77839a;margin-top:3px}
+.links{display:flex;align-items:center;gap:27px;font-size:14px;font-weight:650;color:#526078}
+.links a:hover{color:var(--blue)}.actions{display:flex;gap:10px}
+.btn{border:0;border-radius:10px;padding:12px 19px;font-weight:750;cursor:pointer;font-size:14px;display:inline-flex;justify-content:center;align-items:center;transition:.2s}
+.btn-outline{border:1px solid #cbd5e4;background:#fff;color:var(--navy)}.btn-gold{background:var(--gold);color:#182747;box-shadow:0 7px 18px #e2b64b35}.btn-blue{background:var(--navy);color:#fff}.btn:hover{transform:translateY(-2px)}
+.menu{display:none;background:none;border:0;font-size:25px;color:var(--navy)}
+.hero{background:radial-gradient(circle at 85% 18%,#28569b 0,transparent 32%),linear-gradient(120deg,#0c2454,#163d7d 62%,#1b4b91);color:#fff;padding:82px 0 74px;overflow:hidden;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:50px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:12px;font-weight:850;letter-spacing:2px;text-transform:uppercase}
+.eyebrow:before{content:"";width:25px;height:2px;background:var(--gold)}
+h1{font-size:clamp(38px,5.3vw,65px);line-height:1.05;letter-spacing:-2px;margin:20px 0}
+h1 span{color:var(--gold)}.hero p{font-size:17px;line-height:1.75;color:#d9e4f5;max-width:590px;margin:0 0 27px}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap}.hero .btn{padding:15px 23px}
+.trust{display:flex;gap:23px;flex-wrap:wrap;margin-top:35px;color:#dce7f6;font-size:12px}.trust span:before{content:"✓";color:var(--gold);font-weight:900;margin-right:7px}
+.hero-card{background:#fff;color:var(--ink);padding:25px;border-radius:22px;box-shadow:0 25px 65px #061a3d55;transform:rotate(1deg)}
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.card-top strong{font-size:15px}.badge{background:#eaf5ee;color:#23804b;padding:7px 10px;border-radius:20px;font-size:11px;font-weight:800}
+.balance{background:linear-gradient(120deg,#102d67,#24549b);border-radius:15px;padding:20px;color:#fff}.balance small{color:#d6e3f6}.balance h2{font-size:30px;margin:8px 0 0}.balance em{font-style:normal;color:var(--gold);font-size:12px}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}.quick div{text-align:center;background:#f4f6fa;border-radius:12px;padding:14px 5px;font-size:11px;font-weight:700;color:#40516e}.quick b{display:block;font-size:21px;margin-bottom:7px}
+section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.kicker{color:#a77b17;font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}.section-head h2{font-size:clamp(28px,4vw,39px);margin:12px 0;color:var(--navy);letter-spacing:-1px}.section-head p{color:var(--muted);line-height:1.7;margin:0}
+.services{background:var(--paper)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.service{background:#fff;border:1px solid #e8edf5;border-radius:16px;padding:23px 19px;box-shadow:0 8px 24px #102d6708}
+.icon{width:48px;height:48px;border-radius:14px;background:#edf2fb;display:grid;place-items:center;font-size:23px;margin-bottom:16px}
+.service h3{margin:0 0 8px;color:var(--navy);font-size:16px}.service p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.feature{padding:24px;border-left:3px solid var(--gold);background:#fbfcfe;border-radius:0 14px 14px 0}.feature h3{margin:0 0 9px;color:var(--navy)}.feature p{margin:0;color:var(--muted);line-height:1.65;font-size:14px}
+.reseller{background:#102d67;color:#fff}.reseller-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px}.reseller h2{font-size:clamp(30px,4vw,43px);margin:12px 0}.reseller p{color:#d4e0f1;line-height:1.8}.reseller-box{border:1px solid #ffffff35;border-radius:18px;padding:25px;background:#ffffff0b}.reseller-box li{margin:13px 0;color:#e5edf8}
+footer{background:#091b3d;color:#d1dced;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot small{color:#9fb0ca}
+.modal{position:fixed;inset:0;background:#07152dcc;display:none;place-items:center;padding:18px;z-index:30}.modal.show{display:grid}.dialog{background:#fff;width:min(430px,100%);padding:28px;border-radius:18px;position:relative}.close{position:absolute;right:17px;top:13px;border:0;background:none;font-size:25px;cursor:pointer;color:#667}.dialog h2{color:var(--navy);margin:0 0 7px}.dialog p{color:var(--muted);font-size:13px;line-height:1.5}.dialog label{display:block;font-size:12px;font-weight:750;margin:15px 0 6px}.dialog input{width:100%;padding:13px;border:1px solid #d8dfeb;border-radius:9px;font-size:14px}.dialog .btn{width:100%;margin-top:18px}.notice{font-size:11px!important;background:#fff8e8;border:1px solid #f0dfb2;padding:10px;border-radius:9px;color:#725719!important}
+@media(max-width:850px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:20px 4%;border-bottom:1px solid #e9edf4;flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.actions .btn{padding:10px 12px}.hero-grid,.reseller-grid{grid-template-columns:1fr}.hero-card{max-width:480px;transform:none}.grid{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:1fr}}
+@media(max-width:480px){.brand{font-size:12px}.brand small{font-size:8px}.actions .btn-outline{display:none}.hero{padding:60px 0}.quick{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr 1fr;gap:10px}.service{padding:17px 13px}.service h3{font-size:14px}.service p{font-size:12px}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#"><span class="logo">S</span><span>SINGERMAN DATA SERVICES<small>CONNECT • RECHARGE • PAY</small></span></a>
+  <nav class="links" id="navlinks"><a href="#services">Our Services</a><a href="#why">Why Choose Us</a><a href="#resellers">Become a Reseller</a><a href="#contact">Contact</a></nav>
+  <div class="actions"><button class="btn btn-outline" data-open="login">Login</button><button class="btn btn-gold" data-open="register">Register</button><button class="menu" id="menu" aria-label="Open menu">☰</button></div>
+ </div>
+</header>
+<main>
+ <section class="hero">
+  <div class="wrap hero-grid">
+   <div><div class="eyebrow">Simple. Fast. Reliable.</div>
+    <h1>Your everyday digital services, <span>made easy.</span></h1>
+    <p>Buy airtime and data, pay bills and manage your digital services from one convenient platform. Welcome to SINGERMAN DATA SERVICES.</p>
+    <div class="hero-buttons"><button class="btn btn-gold" data-open="register">Create an Account&nbsp; →</button><button class="btn btn-outline" data-open="login">Customer Login</button></div>
+    <div class="trust"><span>Convenient access</span><span>Clear transaction records</span><span>Customer support</span></div>
+   </div>
+   <div class="hero-card">
+    <div class="card-top"><strong>Customer services</strong><span class="badge">Platform preview</span></div>
+    <div class="balance"><small>Welcome to your digital service hub</small><h2>One platform.</h2><em>Multiple everyday services</em></div>
+    <div class="quick"><div><b>📶</b>Data</div><div><b>📱</b>Airtime</div><div><b>💡</b>Electricity</div><div><b>📺</b>Cable TV</div></div>
+   </div>
+  </div>
+ </section>
+ <section class="services" id="services">
+  <div class="wrap"><div class="section-head"><div class="kicker">What we offer</div><h2>Services at your fingertips</h2><p>Our planned service catalogue brings popular Nigerian airtime, data and bill-payment options together.</p></div>
+   <div class="grid">
+    <article class="service"><div class="icon">📶</div><h3>Data Bundles</h3><p>MTN, Airtel, Glo and 9mobile data plans.</p></article>
+    <article class="service"><div class="icon">📱</div><h3>Airtime VTU</h3><p>Convenient airtime top-ups across supported networks.</p></article>
+    <article class="service"><div class="icon">💡</div><h3>Electricity Bills</h3><p>Electricity bill payments for supported distribution companies.</p></article>
+    <article class="service"><div class="icon">📺</div><h3>Cable TV</h3><p>DStv, GOtv and Startimes subscription renewals.</p></article>
+    <article class="service"><div class="icon">👛</div><h3>Wallet Funding</h3><p>A customer wallet with clear funding and debit records.</p></article>
+    <article class="service"><div class="icon">🤝</div><h3>Reseller Accounts</h3><p>Tools and pricing options for approved resellers.</p></article>
+    <article class="service"><div class="icon">🎁</div><h3>Referral Programme</h3><p>Invite customers through a transparent referral system.</p></article>
+    <article class="service"><div class="icon">🧾</div><h3>Transaction Records</h3><p>Review transaction references and purchase status.</p></article>
+   </div>
+  </div>
+ </section>
+ <section id="why"><div class="wrap"><div class="section-head"><div class="kicker">Why choose us</div><h2>Built around trust and convenience</h2><p>We are developing the platform with a focus on reliable service, transparent records and customer protection.</p></div>
+  <div class="features"><div class="feature"><h3>Clear records</h3><p>Customers will be able to view transaction references, dates and delivery status.</p></div><div class="feature"><h3>Secure account design</h3><p>Account access and wallet operations will be protected with appropriate security controls.</p></div><div class="feature"><h3>Support when needed</h3><p>A support channel will help customers resolve questions and transaction issues.</p></div></div>
+ </div></section>
+ <section class="reseller" id="resellers"><div class="wrap reseller-grid"><div><div class="eyebrow">Grow with us</div><h2>Build your own reseller business.</h2><p>Our planned reseller programme will give approved partners access to reseller tools, pricing and transaction records from one dashboard.</p><button class="btn btn-gold" data-open="register">Register your interest&nbsp; →</button></div>
+ <div class="reseller-box"><h3>Reseller tools planned</h3><ul><li>Dedicated reseller account</li><li>Transparent purchase and sales records</li><li>Reseller pricing controls for administrators</li><li>Referral tracking and support</li></ul></div></div></section>
+ <section id="contact"><div class="wrap"><div class="section-head"><div class="kicker">We're getting ready</div><h2>Have a question?</h2><p>Customer support contact details will be published here before public launch. Please check back for official contact channels.</p></div></div></section>
+</main>
+<footer><div class="wrap foot"><div class="brand" style="color:#fff"><span class="logo">S</span><span>SINGERMAN DATA SERVICES<small style="color:#a9bad4">CONNECT • RECHARGE • PAY</small></span></div><small>© <span id="year"></span> SINGERMAN DATA SERVICES. All rights reserved.</small></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><button class="close" id="close" aria-label="Close">×</button><h2 id="modalTitle">Welcome</h2><p id="modalText">This account feature is being prepared.</p><div id="formFields"></div><p class="notice">Preview only: account creation, login, payments and purchases are not connected yet. Do not enter real passwords or payment details.</p></div></div>
+<script>
+const modal=document.getElementById('modal'), title=document.getElementById('modalTitle'), desc=document.getElementById('modalText'), fields=document.getElementById('formFields');
+function openModal(type){const register=type==='register';title.textContent=register?'Create your account':'Customer login';desc.textContent=register?'Join SINGERMAN DATA SERVICES. Registration will be enabled when the secure backend is connected.':'Sign in to your customer dashboard when account access is launched.';fields.innerHTML=register?'<label>Full name</label><input placeholder="Your full name" autocomplete="name"><label>Phone number</label><input placeholder="080XXXXXXXX" inputmode="tel"><label>Email address</label><input placeholder="you@example.com" type="email" autocomplete="email"><button class="btn btn-blue" type="button">Registration coming soon</button>':'<label>Phone number or email</label><input placeholder="Your phone number or email"><label>Password</label><input placeholder="Your password" type="password"><button class="btn btn-blue" type="button">Login coming soon</button>';modal.classList.add('show')}
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>openModal(b.dataset.open)));
+document.getElementById('close').onclick=()=>modal.classList.remove('show');modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
+document.getElementById('menu').onclick=()=>document.getElementById('navlinks').classList.toggle('open');
+document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
